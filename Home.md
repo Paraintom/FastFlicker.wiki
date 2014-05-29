@@ -21,4 +21,3 @@ Then click on Connect, if connected you should see `connected` on both of the pa
 Then instead of 'Hello World!', just put the same subject for both windows let's say 'test', and click on send.
 The server acknowledge the subject doing an echo that you should see.
 Then any message written on a windows should be visible on the other.
-The 
