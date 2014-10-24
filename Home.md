@@ -14,10 +14,9 @@ you can change it to any other port's number:
 Perfect, your server is now running on localhost on the port you have choosen!
 
 ### Test it
-Open twice the web page websocket.html
-The default connexion string should be the good one, else change it to the good value.
+Open twice the web page websocket.html [here](http://htmlpreview.github.io/?https://github.com/Paraintom/FastFlicker/blob/master/websocket.html)
 Then click on Connect, if connected you should see `connected` on both of the page.
 
-Then instead of 'Hello World!', just put the same subject for both windows let's say 'test', and click on send.
+Then instead of 'Hello World!', just put the same subject for both windows let's say 'test', and click on send **on both windows**.
 The server acknowledge the subject doing an echo that you should see.
 Then any message written on a windows should be visible on the other.
