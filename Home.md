@@ -5,7 +5,7 @@ Welcome to the FastFlicker wiki!
 Launch git bash where you want to download the solution, then type : 
 `git clone https://github.com/Paraintom/FastFlicker.git`
 
-### Launch the application
+### Launch the application (Tested with Python 2.7.8)
 launch `FastFlicker.py`.
 Under windows, it is just a matter of double clicking on the file.
 In the last line of this file, you see that the port by default is 8099.
