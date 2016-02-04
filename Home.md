@@ -23,5 +23,7 @@ Then any message written on a windows should be visible on the other.
 
 ### Example 
 For a real-life integration:
+
    1- launch the service
-   2- open [the chat component](http://htmlpreview.github.io/?https://github.com/Paraintom/FastFlicker/blob/master/ChatWebcomponentExample/chatComponent/index.html)
+
+   2- open [the chat component](http://olivettom.com/chatExample/chatComponent/)
