@@ -20,3 +20,8 @@ Then click on Connect, if connected you should see `connected` on both of the pa
 Then instead of 'Hello World!', just put the same subject for both windows let's say 'test', and click on send **on both windows**.
 The server acknowledge the subject doing an echo that you should see.
 Then any message written on a windows should be visible on the other.
+
+### Example 
+For a real-life integration:
+   1- launch the service
+   2- open [the chat component](http://htmlpreview.github.io/?https://github.com/Paraintom/FastFlicker/blob/master/ChatWebcomponentExample/chatComponent/index.html)
